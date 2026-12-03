@@ -55,7 +55,7 @@ const translations = {
         "education.academic.highschool": "Ensino Médio",
 
         "sections.projects": "Projetos",
-        "projects.languageTool.description": "Ferramenta voltada para aprendizado e prática de idiomas, com funcionalidades ainda em definição.",
+        "projects.languageTool.description": "Plataforma de aprendizado de idiomas com foco inicial no japonês, desenvolvida para integrar flashcards, repetição espaçada e exercícios de leitura, escuta, fala e escrita.",
         "projects.helpDesk.description": "Aplicação full-stack para gerenciamento de chamados de suporte, usuários, funções, atribuições e configurações de conta.",
 
         "sections.contact": "Contato",
@@ -121,7 +121,7 @@ const translations = {
         "education.academic.highschool": "High School",
 
         "sections.projects": "Projects",
-        "projects.languageTool.description": "A tool focused on language learning, with features still being defined.",
+        "projects.languageTool.description": "A language learning platform initially focused on Japanese, designed to integrate flashcards, spaced repetition, and reading, listening, speaking, and writing exercises.",
         "projects.helpDesk.description": "A full-stack application for managing support tickets, users, roles, assignments and account settings.",
 
         "sections.contact": "Contact",
